@@ -3,6 +3,7 @@
     <module name="Yireo_EmptyPage">
         <sequence>
             <module name="Magento_Store"/>
+            <module name="Magento_Theme"/>
         </sequence>
     </module>
 </config>

@@ -2,7 +2,8 @@
     "module_name": "Yireo_EmptyPage",
     "composer_name": "yireo/module-empty-page",
     "sequence": [
-        "Magento_Store"
+        "Magento_Store",
+        "Magento_Theme"
     ],
     "phpcs_severity": "7",
     "phpstan_level": "9",
@@ -15,7 +16,8 @@
     "skip_magento_versions": [],
     "skip_css_utils": false,
     "modules": [
-        "Magento_Store"
+        "Magento_Store",
+        "Magento_Theme"
     ],
     "components": [],
     "config": [],
