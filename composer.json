@@ -8,6 +8,9 @@
         "magento/module-store": "^101.1.7",
         "magento/module-theme": "^101.1.7"
     },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5 || ^10.5"
+    },
     "license": "OSL-3.0",
     "autoload": {
         "files": [
