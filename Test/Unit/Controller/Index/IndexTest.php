@@ -23,9 +23,9 @@ class IndexTest extends TestCase
 
     public function testControllerOnlyHandlesGetRequests(): void
     {
-        $controller = new Index($this->createMock(PageFactory::class));
+        $interfaces = class_implements(Index::class);
 
-        $this->assertInstanceOf(HttpGetActionInterface::class, $controller);
-        $this->assertNotInstanceOf(HttpPostActionInterface::class, $controller);
+        $this->assertContains(HttpGetActionInterface::class, $interfaces);
+        $this->assertNotContains(HttpPostActionInterface::class, $interfaces);
     }
 }
