@@ -19,6 +19,7 @@ class ModuleTest extends TestCase
     public function testIfModuleIsKnownAndEnabled(): void
     {
         $moduleList = Bootstrap::getObjectManager()->create(ModuleList::class);
+        $this->assertInstanceOf(ModuleList::class, $moduleList);
         $this->assertTrue($moduleList->has('Magento_Store'));
         $this->assertTrue($moduleList->has('Magento_Theme'));
         $this->assertTrue($moduleList->has('Yireo_EmptyPage'));
